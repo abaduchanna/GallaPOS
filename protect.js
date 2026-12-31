@@ -1,5 +1,5 @@
 /*
- * GallaGuru - source protection (V8 bytecode via bytenode).
+ * GallaPOS - source protection (V8 bytecode via bytenode).
  * Developed by www.3SVerse.com
  *
  *   node protect.js prepare   -> snapshot main.js/preload.js, make them

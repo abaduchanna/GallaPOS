@@ -1,7 +1,7 @@
 {
-  "name": "3sverse-pos",
+  "name": "gallapos",
   "version": "1.1.0",
-  "description": "GallaGuru - Point of Sale for Pakistan (GST + custom slabs, users & permissions, thermal printing, Google Drive sync, WhatsApp invoices)",
+  "description": "GallaPOS - Point of Sale for Pakistan (GST + custom slabs, users & permissions, thermal printing, Google Drive sync, WhatsApp invoices)",
   "author": "3SVerse",
   "main": "main.js",
   "scripts": {
@@ -10,7 +10,7 @@
   },
   "build": {
     "appId": "com.3sverse.pos",
-    "productName": "GallaGuru",
+    "productName": "GallaPOS",
     "files": [
       "main.js",
       "preload.js",
@@ -22,7 +22,7 @@
         "nsis",
         "portable"
       ],
-      "artifactName": "GallaGuru-Setup.${ext}"
+      "artifactName": "GallaPOS-Setup.${ext}"
     },
     "nsis": {
       "installerIcon": "renderer/assets/icon.ico",
@@ -32,10 +32,10 @@
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "shortcutName": "GallaGuru"
+      "shortcutName": "GallaPOS"
     },
     "portable": {
-      "artifactName": "GallaGuru-Portable.${ext}"
+      "artifactName": "GallaPOS-Portable.${ext}"
     }
   },
   "devDependencies": {

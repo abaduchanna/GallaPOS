@@ -1,6 +1,6 @@
 {
-  "name": "GallaGuru Mobile",
-  "short_name": "GallaGuru",
+  "name": "GallaPOS Mobile",
+  "short_name": "GallaPOS",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

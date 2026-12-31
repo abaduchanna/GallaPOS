@@ -1,4 +1,4 @@
-/* GallaGuru - preload bridge */
+/* GallaPOS - preload bridge */
 const { contextBridge, ipcRenderer } = require('electron');
 contextBridge.exposeInMainWorld('novapos', {
   isElectron: true,

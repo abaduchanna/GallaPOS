@@ -1,13 +1,13 @@
-# GallaGuru
+# GallaPOS
 
-Formerly 3SVerse POS. On Windows, install the new version over the old one; the shop data stays in place.
+Formerly GallaGuru (and 3SVerse POS before that). On Windows, install the new version over the old one; the shop data stays in place.
 
 A customer-ready Point of Sale for Pakistan. Windows `.exe` and Android `.apk`, fully offline-capable, with automatic Google Drive backup that syncs multiple terminals.
 
 ## Downloads (latest: pos-v1.0.10)
-- `GallaGuru-Setup.exe` — Windows installer (the shop owner double-clicks this)
-- `GallaGuru-Portable.exe` — Windows, no install
-- `GallaGuru-Android.apk` — Android
+- `GallaPOS-Setup.exe` — Windows installer (the shop owner double-clicks this)
+- `GallaPOS-Portable.exe` — Windows, no install
+- `GallaPOS-Android.apk` — Android
 
 How the EXE is built: see **GET-THE-EXE.md** (free cloud build in your browser — no Node.js).
 

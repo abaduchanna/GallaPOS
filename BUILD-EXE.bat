@@ -1,8 +1,8 @@
 @echo off
-title GallaGuru - Build the .exe
+title GallaPOS - Build the .exe
 color 0a
 echo ============================================================
-echo          GallaGuru  -  Building Windows .exe
+echo          GallaPOS  -  Building Windows .exe
 echo ============================================================
 echo.
 where node >nul 2>nul
@@ -37,8 +37,8 @@ if %errorlevel% neq 0 ( echo  [X] Build failed. & pause & exit /b )
 echo.
 echo ============================================================
 echo   DONE! Your installer is in the "dist" folder:
-echo     - GallaGuru-Setup-1.0.0.exe       (installer)
-echo     - GallaGuru-Portable-1.0.0.exe    (no install needed)
+echo     - GallaPOS-Setup-1.0.0.exe       (installer)
+echo     - GallaPOS-Portable-1.0.0.exe    (no install needed)
 echo   Source code is protected: the app ships as V8 bytecode only.
 echo ============================================================
 explorer dist

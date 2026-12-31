@@ -1,4 +1,4 @@
-name: Build GallaGuru Windows EXE
+name: Build GallaPOS Windows EXE
 on:
   push:
   workflow_dispatch: {}
@@ -59,9 +59,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tag_name: pos-v${{ env.VERSION }}
-          name: GallaGuru v${{ env.VERSION }}
+          name: GallaPOS v${{ env.VERSION }}
           body: |
-            3SVerse POS is now called GallaGuru. On Windows, install it over the old
+            3SVerse POS is now called GallaPOS. On Windows, install it over the old
             version; your shop data, Google Drive folder and backups stay where they are.
 
             **Android:** this APK does not install over an earlier one, because each build has a
@@ -70,9 +70,9 @@ jobs:
 
             Automated build of commit ${{ github.sha }}.
 
-            - `GallaGuru-Setup.exe` - Windows installer (NSIS)
-            - `GallaGuru-Portable.exe` - Windows portable, no install needed
-            - `GallaGuru-Android.apk` - Android app (side-load)
+            - `GallaPOS-Setup.exe` - Windows installer (NSIS)
+            - `GallaPOS-Portable.exe` - Windows portable, no install needed
+            - `GallaPOS-Android.apk` - Android app (side-load)
           files: dist/*.exe
           allow_updates: true
           make_latest: true
